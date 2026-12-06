@@ -18,6 +18,7 @@ I work mostly on backend systems and developer tooling. I enjoy the parts of sof
 - [**Axiom**](https://axiommath.app/) — Short daily mental-math puzzles.
 - [**Aprofy**](https://aprofy.app/) — A study planner built around deliberate practice.
 - [**Puttsy**](https://puttsy.app/) — Golf data turned into personal trends.
+- [**Lastwit**](https://lastwit.app/) — Brain-game tournaments: the same puzzle for everyone, one attempt a day.
 
 ## What I study
 
